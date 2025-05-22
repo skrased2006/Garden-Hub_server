@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "gerden-hub-client",
   "private": true,
   "version": "0.0.0",
@@ -34,5 +35,23 @@
     "react-router": "^7.6.0",
     "tailwindcss": "^4.1.7",
     "vite": "^6.3.5"
+=======
+  "name": "garden-hub-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "mongodb": "^6.16.0"
+>>>>>>> c822b5718f5d07507fb528f797dd460781fb610d
   }
 }

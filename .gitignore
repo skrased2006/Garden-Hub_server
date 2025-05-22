@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -28,3 +29,7 @@ dist-ssr
 *.sw?
 
 
+=======
+node_modules
+.env
+>>>>>>> c822b5718f5d07507fb528f797dd460781fb610d
